@@ -1,0 +1,852 @@
+/*
+
+Template 2081 Solution
+
+http://www.tooplate.com/view/2081-solution
+
+*/
+  
+  
+
+body
+	{
+		background: #ffffff;
+        font-family: 'Raleway', sans-serif;
+		font-weight: 400;
+        position: relative;
+	}
+
+h2, h3, h4
+    {
+        font-weight: bold;
+    }
+
+p
+    {
+        line-height: 26px;
+    }
+
+/* start all section */
+#service, #divider, #about, #team, #newsletter,
+ #pricing, #portfolio, #client, #contact
+    {
+        padding-top: 100px;
+        padding-bottom: 100px;
+        position: relative;
+    }
+/* end all section */
+
+/* start nagivation */
+
+
+.navbar-default {
+    background: #B91C1C; /* Substitua #fff por #B91C1C */
+    border: none;
+    box-shadow: 0px 2px 8px 0px rgba(50, 50, 50, 0.08);
+    margin: 0 !important;
+    padding: 0;
+}
+
+
+.navbar-default .navbar-nav li a
+    {
+        font-size: 13px;
+        font-weight: bold;
+        line-height: 35px;
+    }
+.navbar-default .navbar-nav li a:hover
+    {
+        color: #FFC400;
+    }
+.navbar-default .navbar-nav > .active > a,
+.navbar-default .navbar-nav > .active > a:hover,
+.navbar-default .navbar-nav > .active > a:focus {
+  color: #FFC400;
+  background-color: transparent;
+}
+.navbar-default .navbar-toggle
+    {
+        border: none;
+        padding-top: 16px;
+    }
+.navbar-default .navbar-toggle .icon-bar
+    {
+        background: #FFC400;
+        border-color: transparent;
+    }
+.navbar-default .navbar-toggle:hover,
+.navbar-default .navbar-toggle:focus { background-color: transparent }
+/* end navigation */
+
+/* start home */        
+#home
+	{
+      padding-top: 13px;
+	}
+.flexslider {
+  margin: 0 0 60px;
+  background: #fff;
+  padding: 0;
+  position: relative;
+  zoom: 1;
+  background-color: #371604;
+  overflow: hidden;
+  margin: 0;
+}
+.flexslider .slides {
+  padding: 0;
+  zoom: 1;
+}
+.flexslider .slides img {
+  width: 100%;
+  min-width: 648px;
+  min-height: 270px;
+  display: block;
+}
+.flexslider .slides > li {
+  display: none;  
+  padding: 0;
+  position: relative;
+  -webkit-backface-visibility: hidden;
+}
+.flexslider img {
+  position: relative;
+  width: 100%;
+}
+.slider-caption {
+  color:white;
+  margin: 0;
+  position: absolute;
+  top: 0;
+  left: 0;
+  text-transform: uppercase;
+  z-index: 7;
+  width: 100%;
+  height: 100%;
+  display: -webkit-box;
+  display: -webkit-flex;
+  display: -ms-flexbox;
+  display: flex;
+  -webkit-box-pack: center;
+  -webkit-justify-content: center;
+      -ms-flex-pack: center;
+          justify-content: center;
+  -webkit-box-align: center;
+  -webkit-align-items: center;
+      -ms-flex-align: center;
+          align-items: center;
+}
+.flexslider .btn
+{
+    background: #FFC400;
+    border-radius: 0;
+    border: 2px solid transparent;
+    color: #FFFFFF;
+    font-weight: bold;
+    margin: 40px 0 0 0;
+    -webkit-transition: all 0.4s ease-in-out;
+    transition: all 0.4s ease-in-out;
+    height: 50px;
+    width: 250px;
+    padding: 12px 10px 10px 10px;
+}
+.flexslider .btn:hover,
+.flexslider .btn:focus {
+    background: #fff;
+    color: #FFC400;
+    border: 2px solid transparent;
+}
+
+/* end home */
+
+/* start service */
+#service .media
+    {
+        padding: 10px;
+    }
+#service .media .fa
+    {
+        color: #202020;
+        font-size: 40px;
+        margin-right: 20px;
+    }
+#service .media .media-heading
+    {
+        border-bottom: 2px solid #202020;
+        font-weight: 600;
+        font-size: 20px;
+        padding-bottom: 10px;
+    }
+/* end service */
+
+/* start divider */
+#divider
+    {
+        background: url('../images/ESCURA-CAIXAS.png');
+        background-size: cover;
+        background-repeat: no-repeat;
+        color: #FFFFFF;
+    }
+#divider h2
+    {
+        font-size: 40px;
+    }
+#divider strong
+    {
+        color: #FFC400;
+    }
+#divider h3
+    {
+        padding-bottom: 30px;
+    }
+/* end divider */
+
+/* start about */
+#about h3
+    {
+        color: #FFC400;
+        font-size: 40px;
+        padding-bottom: 10px;
+    }
+#about h4
+    {
+        padding-bottom: 10px;
+    }
+#about .progress
+    {
+        border-radius: 4px;
+        background: #ffffff;
+        height: 6px;
+    }
+#about .progress .progress-bar-danger
+    {
+        background: #FFC400;
+    }
+#about .text-top
+    {
+        padding-top: 50px;
+    }
+#about span
+    {
+        display: block;
+        padding-bottom: 10px;
+    }
+#about small
+    {
+        font-weight: bold;
+        padding-left: 200px;
+    }
+/* end about */
+
+/* MISSÃO VISÃO E VALORES */
+#mvv {
+    padding: 60px 0;
+    background: #f9f9f9;
+  }
+  
+  .mvv-box {
+    text-align: center;
+    padding: 20px;
+    background: white;
+    border-radius: 10px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    transition: transform 0.3s ease-in-out;
+  }
+  
+  .mvv-box:hover {
+    transform: translateY(-5px);
+  }
+  
+  .titulo-mvv {
+    color: #FFD500 !important; /* Cor personalizada */
+    margin-top: -10px; /* Move o título um pouco para cima */
+    margin-bottom: 30px; /* Aumenta o espaço abaixo do título */
+}
+
+
+
+  .mvv-box i {
+    color: #B91C1C;
+    margin-bottom: 15px;
+  }
+  
+  .mvv-box h3 {
+    font-size: 22px;
+    margin-bottom: 10px;
+  }
+  
+  .mvv-box p {
+    font-size: 16px;
+    color: #666;
+  }
+  
+/* FIM MISSÃO VISÃO E VALORES  */
+
+
+
+
+
+
+
+/* start newsletter */
+#newsletter
+{
+    background: url('../images/teste.jpeg') center center;
+    background-size: cover;
+    background-repeat: no-repeat;
+    color: #ffffff;
+    text-align: center;
+    padding-top: 120px;
+    padding-bottom: 120px;
+}
+
+
+    .social-icon-lg {
+        font-size: 1.4em;
+        margin-left: 8px;
+    }
+    
+#newsletter p
+    {
+        padding-bottom: 30px;
+    }
+#newsletter .btn
+    {
+        background: transparent;
+        border-radius: 0px;
+        color: #ffffff;
+        margin-top: 40px;
+    }
+#newsletter .form-control
+    {
+        background: transparent;
+        border-color: #f2f2f2;
+        border-radius: 0px;
+        color: #ffffff;
+        height: 50px;
+    }
+#newsletter input[type="submit"]
+    {
+        background: #FFC400;
+        border: 2px solid transparent;
+        color: #0B2145;
+    }
+#newsletter .form-control::-moz-placeholder {
+  color: #ffffff;
+  opacity: 1;
+}
+#newsletter .form-control:-ms-input-placeholder {
+  color: #ffffff;
+}
+#newsletter .form-control::-webkit-input-placeholder {
+  color: #ffffff;
+}
+/* end newsletter */
+
+/* start pricing */
+#pricing
+    {
+        border-bottom: 1px solid #f6f6f6;
+    }
+#pricing .col-md-3,
+#pricing .col-sm-6
+    {
+        padding: 0;
+        margin: 0;
+    }
+#pricing .plan
+  {
+    border: 1px solid #f6f6f6;
+    margin-top: 100px;
+    transition: all 0.4s ease-in;
+    padding: 40px;
+  }
+#pricing .plan_one
+ {
+    margin-top: 60px;
+ }
+#pricing .plan_two
+ {
+    margin-top: 80px;
+ }
+#pricing .plan_three
+ {
+    margin-top: 40px;
+ }
+#pricing .plan_four
+ {
+    margin-top: 0px;
+ }
+#pricing .plan:hover
+  {
+    background: #202020;
+    color: #ffffff;
+    transform: scale(1.0);
+  }
+#pricing .plan .plan_title
+  {
+    border-bottom: 1px solid #f6f6f6;
+    color: #FFC400;
+    font-size: 30px;
+    padding: 20px;
+  }
+#pricing .plan ul
+  {
+    padding: 0;
+  }
+#pricing .plan ul li
+  {
+    display: block;
+    padding: 20px 0 20px 0;
+  }
+#pricing .plan .btn
+  {
+    background: #FFC400;
+    border: none;
+    border-radius: 2px;
+    font-weight: bold;
+    font-size: 12px;
+    width: 120px;
+    margin-top: 20px;
+    margin-bottom: 20px;
+    transition: all 0.4s ease-in-out;
+  }
+#pricing .plan .btn:hover
+  {
+    background: #FFFFFF;
+    color: #FFC400;
+  }
+/* end pricing */
+
+/* start portfolio */
+#portfolio h2
+    {
+        padding-bottom: 30px;
+    }
+#portfolio .portfolio-thumb
+    {
+        overflow: hidden;
+        margin: 0;
+        position: relative;
+    }
+#portfolio .portfolio-thumb .portfolio-overlay
+    {
+        background: #333;
+        color: #ffffff;
+        top: 0;
+        right: 0;
+        left: 0;
+        bottom: 0;
+        width: 100%;
+        height: 100%;
+        padding: 60px 60px 0px 60px;
+        text-align: center;
+        position: absolute;
+        opacity: 0;
+        transition: all 0.4s ease-in-out;
+    }
+#portfolio .portfolio-thumb:hover .portfolio-overlay
+    {
+        opacity: 0.9;
+        transform: scale(1.1);
+    }
+#portfolio .portfolio-thumb .portfolio-overlay .fa
+    {
+        border: 1px solid #ffffff;
+        border-radius: 50%;
+        color: #ffffff;
+        width: 40px;
+        height: 40px;
+        line-height: 40px;
+        text-align: center;
+        text-decoration: none;
+        margin-right: 6px;
+        margin-bottom: 10px;
+    }
+/*filter css*/
+.filter-wrapper {
+    width: 100%;
+    margin: 0 0 24px 0;
+    overflow: hidden;
+    text-align: center;
+}
+.filter-wrapper li {
+    display: inline-block;
+    margin: 4px;
+}
+.filter-wrapper li a {
+    border: 1px solid #f2f2f2;
+    border-radius: 4px;
+    color: #999;
+    padding: 8px 17px;
+    display: block;
+    text-decoration: none;
+}
+/*isotope box css*/
+.iso-box-section {
+    width: 100%;
+    margin: 0 0 24px 0;
+}
+.iso-box-wrapper {
+    width: 100%;
+    padding: 0;
+    clear: both;
+    position: relative;
+}
+.iso-box {
+    position: relative;
+    min-height: 50px;
+    float: left;
+    overflow: hidden;
+    margin-bottom: 20px;
+}
+.iso-box > a {
+    display: block;
+    width: 100%;
+    height: 100%;
+    overflow: hidden;
+}
+.iso-box > a {
+    display: block;
+    width: 100%;
+    height: 100%;
+    overflow: hidden;
+}
+.fluid-img {
+    width: 100%;
+    display: block;
+    height: auto;
+}
+/* end portfolio */
+
+
+
+
+#contact
+    {
+        background: url('../images/teste2.png');
+        background-size: cover;
+        background-repeat: no-repeat;
+        color: #ffffff;
+    }
+#contact h3
+    {
+        font-weight: bold;
+        padding-bottom: 20px;
+    }
+#contact .fa
+    {
+        color: #FFC400;
+        font-size: 18px;
+        padding-bottom: 14px;
+    }
+#contact .form-control
+    {
+        background: #f2f2f2;
+        border-radius: 4px;
+        box-shadow: none;
+        margin-bottom: 20px;
+        transition: all 0.4s ease-in-out;
+    }
+#contact input
+    {
+        height: 50px;
+    }
+#contact input[type="submit"]
+    {
+        color: #202020;
+        font-weight: bold;
+        margin-bottom: 80px;
+    }
+#contact input[type="submit"]:hover
+    {
+        background: #d1b96be8;
+    }
+ #contact .form-control::-moz-placeholder {
+  color: #666;
+  opacity: 1;
+}
+#contact .form-control:-ms-input-placeholder {
+  color: #666;
+}
+#contact .form-control::-webkit-input-placeholder {
+  color: #666;
+}
+/* end contact */
+
+/* start google map */
+#map-canvas
+  {
+    border: none;
+    width: 100%;
+    height: 320px;
+  }
+/* end google map */
+
+/* start footer */
+footer
+    {
+        padding-top: 10px;
+        padding-bottom: 10px;
+    }
+footer p
+    {
+        line-height: 12px;
+    }
+footer .social-icon
+    {
+        top: 0px;
+    }
+/* end footer */
+
+.too-icon {
+	padding: 10px;
+}
+
+/* start social icon */
+.social-icon
+    {
+        position: relative;
+        padding: 0;
+        margin: 0;
+        top: 20px;
+    }
+.social-icon li
+    {
+        display: inline-block;
+        list-style: none;
+    }
+.social-icon li a
+    {
+        color: #333;
+        font-size: 13px;
+        text-decoration: none;
+        transition: all 0.4s ease-in-out;
+        width: 40px;
+        height: 40px;
+        line-height: 40px;
+        text-align: center;
+    }
+.social-icon li a:hover
+    {
+        background: #f2f2f2;
+    }
+/* end social icon */
+
+@media only screen and (max-width: 1199px) {
+    .flexslider h1 { font-size: 30px; }
+    .flexslider h2 { font-size: 24px; }
+}
+
+/* start templatemo 768 media quires */
+@media only screen and ( max-width: 768px ) {
+    .navbar-default .navbar-brand { margin-left: 20px; }
+    .navbar-default .navbar-nav { margin: 0; }
+    .navbar-default .navbar-collapse
+    {
+        padding-left: 20px;
+        padding-right: 20px;
+    }
+    .flexslider h1 { font-size: 26px; }
+    .flexslider h2 { font-size: 18px; }
+    .templatemo-slider-btn { 
+        margin-top: 10px; 
+        width: 180px;
+        height: 40px;
+        padding-top: 8px;
+    }
+}
+
+.navbar-brand img {
+    max-width: 300px;  /* Ajuste o tamanho da logo conforme necessário */
+    height: auto;  /* Garante que a altura se ajuste automaticamente para manter a proporção */
+    display: block;  /* Remove o espaço abaixo da imagem */
+}
+
+.navbar-brand {
+    padding: 0;  /* Remove o padding extra, se houver */
+}
+
+
+footer {
+    background-color: #f8f9fa;
+    padding: 20px 0;
+}
+
+footer .social-icon {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+footer .social-icon a {
+    color: #eeff00;
+   }
+
+footer .social-icon a:hover {
+    color: #007bff;
+}
+
+footer .container {
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+footer p, footer small {
+    color: #333;
+}
+
+footer .text-right {
+    text-align: right;
+}
+
+ 
+
+@media (max-width: 768px) { /* Ajuste o tamanho conforme necessário */
+    .imagem-sobre {
+        display: none;
+    }
+}
+
+
+/* end templatemo 768 media quires */
+
+/* start templatemo 600 media quires */
+@media only screen and ( max-width: 640px ) {   
+    .flexslider h1 { font-size: 20px; }
+    .flexslider h2 { font-size: 14px; }
+    .templatemo-slider-btn {
+        width: auto;
+        height: auto;
+        padding: 10px 20px;
+        margin-top: 10px; 
+    }
+}
+/* end templatemo 600 media quires */
+
+/* start templatemo 360 media quires */
+@media only screen and ( max-width: 360px ) {
+    #team .col-md-4
+        {
+            padding-top: 40px;
+        }
+    
+}
+/* end templatemo 360 media quires */
+.social-icon a {
+    margin: 0 10px; /* Aumenta a distância horizontal entre os ícones */
+    font-size: 32px; /* Aumenta o tamanho dos ícones */
+    color: yellow; /* Define a cor amarela para os ícones */
+    transition: color 0.3s ease; /* Animação suave ao passar o mouse */
+}
+
+.social-icon a:hover {
+    color: #007bff;
+}
+/* Estilo para o botão de WhatsApp */
+a svg {
+    transition: transform 0.3s ease, filter 0.3s ease;
+}
+
+/* Efeito de hover */
+a:hover svg {
+    transform: scale(1.1); /* Aumenta o tamanho */
+    filter: brightness(1.2); /* Aumenta o brilho */
+}
+
+/* Efeito de sombra quando o mouse está sobre o ícone */
+a:hover {
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2); /* Sombra ao redor */
+}
+
+/* Adiciona uma animação suave ao ícone */
+a svg {
+    transition: all 0.3s ease-in-out;
+}
+.owl-carousel img {
+    width: 150px; /* Tamanho padrão */
+    height: auto; /* Mantém a proporção */
+    object-fit: contain; /* Mantém a imagem dentro da área sem distorcer */
+    max-height: 100px; /* Ajuste conforme necessário */
+    display: block;
+    margin: auto;
+  }
+  
+  .owl-carousel a {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: white;
+    padding: 10px;
+    border-radius: 5px;
+    height: 120px; /* Ajuste para manter proporção */
+  }
+  
+  /* Ajuste para telas menores */
+  @media (max-width: 768px) {
+    .owl-carousel img {
+      width: 120px; /* Reduz um pouco o tamanho */
+      max-height: 80px;
+    }
+  
+    .owl-carousel a {
+      height: 100px; /* Ajuste proporcional */
+    }
+  }
+  
+  @media (max-width: 480px) {
+    .owl-carousel img {
+      width: 100px; /* Ainda menor para telas pequenas */
+      max-height: 70px;
+    }
+
+    
+  
+    .owl-carousel a {
+      height: 90px;
+    }
+  }
+/* Menu de navegação */
+
+
+@media only screen and (max-width: 768px) {
+    #portfolio .filter-wrapper h3 {
+      text-align: center !important;
+      margin: 0 auto;
+    }
+  }
+
+/* Garante que o container e seus filhos não sobrescrevam */
+footer .container,
+footer .container .row,
+footer .container .row > div {
+    background-color: transparent !important;
+}
+
+.navbar-header {
+    height: auto;
+    display: flex;
+    align-items: center;
+    padding: 5px 0; /* Reduz o espaço geral */
+}
+
+.navbar-brand {
+    margin: 0;
+    padding: 0;
+    display: flex;
+    align-items: center;
+}
+
+.navbar-brand img {
+    height: 65px; /* Tamanho ideal entre 60~70px */
+    width: auto;
+    margin: 0 10px; /* Espaço lateral para respiro */
+}
+
+  #submit {
+    transition: background-color 0.3s ease;
+  }
+
+  #submit:hover {
+    background-color: #e6c200; /* tom mais escuro de amarelo */
+  }
